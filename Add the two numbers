@@ -1,0 +1,6 @@
+a=int(input("Enter the first numbet:"))
+print("Enter the first number:")
+b=int(input("Enter the second number"))
+print("Enter the first number")
+c=a+b
+print(c)

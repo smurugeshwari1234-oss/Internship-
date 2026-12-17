@@ -1,0 +1,7 @@
+a=str(input("enter a gender code:"))
+if(a in "m" or "M"):
+    print("male")
+elif(a in "f" or "F"):
+    print("female")
+else:
+    print("invalid")

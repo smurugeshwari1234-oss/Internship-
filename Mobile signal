@@ -1,0 +1,7 @@
+a=str(input("Enter the character:"))
+if(a=='H'):
+   print("2G")
+elif(a=='G'):
+   print("3G")
+else:
+   print("4G")         

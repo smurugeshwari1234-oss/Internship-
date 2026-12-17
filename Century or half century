@@ -1,0 +1,7 @@
+a=int(input("enter the century value"))
+if(a>=100):
+    print("century")
+elif(50<a<100):
+    print("half century")
+else:
+    print("no century")

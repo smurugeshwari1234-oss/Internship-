@@ -1,0 +1,5 @@
+a=int(input("Enter the mark"))
+if(a>=40):
+    print("pass")
+else:
+    print("Fail")

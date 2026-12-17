@@ -1,0 +1,6 @@
+a=int(input("Enter the first no:"))
+b=int(input("Enter the next no"))
+if(a<=b):
+    print(b)
+else:
+    print(a)

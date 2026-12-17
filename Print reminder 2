@@ -1,0 +1,3 @@
+a=int(input("Enter the no:"))
+b=a%5
+print("Rminder",str(b))
